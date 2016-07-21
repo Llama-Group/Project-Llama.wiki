@@ -9,5 +9,5 @@ This project is intended to:
 * Learn the knowledge from textbooks in a different way.
 
 Content:
-* [Introducing to git](https://github.com/Llama-Group/Project-Llama/wiki/Git-get-started)
+* [Introduction to git](https://github.com/Llama-Group/Project-Llama/wiki/Git-get-started)
 * Algorithm list and manual
