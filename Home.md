@@ -4,9 +4,10 @@ This wiki is created and maintained by all the contributors (although there're o
 
 This project is intended to:
 * Use git in practical.
+* Learn how a team works
 * Practice programming.
 * Learn the knowledge from textbooks in a different way.
 
 Content:
-* (Introducing to git)[https://github.com/Llama-Group/Project-Llama/wiki/Git-get-started]
+* [Introducing to git](https://github.com/Llama-Group/Project-Llama/wiki/Git-get-started)
 * Algorithm list and manual
