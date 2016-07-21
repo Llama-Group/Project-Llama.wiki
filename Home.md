@@ -7,6 +7,7 @@ This project is intended to:
 * Learn how a team works
 * Practice programming.
 * Learn the knowledge from textbooks in a different way.
+* Create reusable algorithms.
 
 Content:
 * [Introduction to git](https://github.com/Llama-Group/Project-Llama/wiki/Git-get-started)
