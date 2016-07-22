@@ -7,7 +7,8 @@
 4. Make your contribution on this branch, commit with commit style guide.
 5. Push your branch to origin.
 6. Create a pull request and link it with the issue.
-7. Assign someone to review your contribution.
+7. Assign someone to review your contribution, and go through Ninja review.
 8. Owner merge your branch to master.
 9. Delete branch.
 10. Close issue.
+11. Update wiki if needed.
