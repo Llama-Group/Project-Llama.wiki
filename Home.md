@@ -12,5 +12,5 @@ This project is intended to:
 Content:
 * [Quick start]()
 * [Introduction to git](https://github.com/Llama-Group/Project-Llama/wiki/Git-get-started)
-* [Introduction to work-flow]()
+* [Introduction to work-flow](https://github.com/Llama-Group/Project-Llama/wiki/Introduction-to-work-flow)
 * [Algorithm list and manual]()
