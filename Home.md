@@ -1,6 +1,6 @@
 Welcome to the Project-Llama wiki!
 
-This wiki is created and maintained by all the contributors (although there're only two for now).
+This wiki is created and maintained by all the contributors.
 
 This project is intended to:
 * Use git in practical.
