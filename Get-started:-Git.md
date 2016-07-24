@@ -1,14 +1,20 @@
 ## Basic knowledge of using git to contribute to this project
 
 First thing first, get a copy of master branch:<br>
-`git clone https://github.com/Llama-Group/Project-Llama`
+```bash
+git clone https://github.com/Llama-Group/Project-Llama
+```
 
 Next time you update the master branch, don't clone it again, just:<br>
-`git pull`<br>
+```bash
+git pull
+```
 Beware: cd into the project folder before pull.
 
 Before contributing to this project, a branch have to be created:<br>
-`git checkout -b <your_branch_name>`
+```bash
+git checkout -b [your_branch_name]
+```
 
 Branch naming guide:<br>
 >Add prefix to your branch name, with category:<br><br>
@@ -18,14 +24,23 @@ Prefix list:<br>
 * refactor/
 
 Commit:
-TO BE ADDED
+```bash
+git commit -s
+```
+>Commit style guid:<br><br>
+* [Title]
+* [Blank line]
+* [Detail]
+* [Blank line]
+* [Automatically added sign-off]
 
 Issue:
-Every time you want to do something(from create a whole new feature to remove a header file importation), you create a branch, along with an issue to track down your branch and allow others to review your work.
-TO BE FILLED
+Create on Github if you want to do something or want someone to do something.
 
 Push:
-TO BE ADDED
+```bash
+git push origin [branch name]
+```
 
 Merge:
 Merge master to your branch.
