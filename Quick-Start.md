@@ -1,4 +1,4 @@
-## Quick Start
+## Quick Start C++
 
 ### 0. Create work directory
 ```bash
