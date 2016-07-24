@@ -27,7 +27,7 @@ Commit:
 ```bash
 git commit -s
 ```
->Commit style guid:<br><br>
+>Commit style guid:<br>
 * [Title]
 * [Blank line]
 * [Detail]
