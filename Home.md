@@ -11,6 +11,6 @@ This wiki is created and maintained by all contributors.
 
 ### Content:
 * [Quick start](https://github.com/Llama-Group/Project-Llama/wiki/Quick-Start)
-* [Introduction to git](https://github.com/Llama-Group/Project-Llama/wiki/Git-get-started)
+* [Get started: git](https://github.com/Llama-Group/Project-Llama/wiki/Get-started:-Git)
 * [Introduction to work-flow](https://github.com/Llama-Group/Project-Llama/wiki/Introduction-to-work-flow)
 * [Algorithm list and manual](https://github.com/Llama-Group/Project-Llama/wiki/Algorithm-List-and-Manual)
