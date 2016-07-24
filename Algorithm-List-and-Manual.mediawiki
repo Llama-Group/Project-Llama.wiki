@@ -7,9 +7,15 @@ __TOC__
 == Depth-first Search ==
 == A* Search ==
 == Genetic Algorithm ==
+= Cryptography =
+== RSA with openssl ==
+Added.
+
 = Statistics & Machine Learning =
 == Min Square ==
 == Logistic Regression ==
 == K-means ==
 == Naive Bayes Classifier ==
+Added.
+
 == Back Propagation Neural Network ==
