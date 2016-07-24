@@ -1,14 +1,22 @@
 Algorithm List and Manual
 __TOC__
+= Sort =
+== Brute Force ==
+== Insertion Sort ==
+== Bucket Sort ==
+== Bubble Sort ==
+== Merge Sort ==
+== Quick Sort ==
+== Sort Combinator ==
 = Search =
-== Iteration ==
+== Brute Force ==
 == Binary Search ==
 == Breath-first Search ==
 == Depth-first Search ==
 == A* Search ==
 == Genetic Algorithm ==
 = Cryptography =
-== RSA with openssl ==
+== RSA with OpenSSL ==
 Added.
 
 = Statistics & Machine Learning =
