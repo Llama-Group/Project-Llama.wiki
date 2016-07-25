@@ -2,12 +2,12 @@
 
 First thing first, get a copy of master branch:<br>
 ```bash
-git clone https://github.com/Llama-Group/Project-Llama
+git clone --recursive https://github.com/Llama-Group/Project-Llama
 ```
 
 Next time you update the master branch, don't clone it again, just:<br>
 ```bash
-git pull
+git pull --recurse-submodules
 ```
 Beware: cd into the project folder before pull.
 
