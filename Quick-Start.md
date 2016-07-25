@@ -4,7 +4,7 @@
 ```bash
 mkdir llama
 cd llama
-git clone https://github.com/Llama-Group/Project-Llama.git
+git clone --recursive https://github.com/Llama-Group/Project-Llama.git
 ```
 
 ### 1.0 Build Llama C++ library
