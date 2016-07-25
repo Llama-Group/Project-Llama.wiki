@@ -23,6 +23,8 @@ Added.
 == Min Square ==
 == Logistic Regression ==
 == K-means ==
+Added.
+
 == Naive Bayes Classifier ==
 Added.
 
