@@ -1,5 +1,11 @@
 ## Basic knowledge of using git to contribute to this project
 
+Idea of the use of git in this project:
+* Each branch is a "version" of the whole project.
+* Pull request(PR) is showing others what you have done, every time you push a new branch to remote, you will create a PR for it. Then they can review your work, and choose to merge to master(apply your work to a "most certain/stable/fundamental branch"), or ask you to change some details.
+* Each PR consists of several commits(or just one). A commit is some changes of the project you have authorised, named, detailed and signed.
+* e.g. A white wall(your project), you decide to draw an elephant on it(you create a local branch), you start drawing on your computer, you draw four legs(1 commit), you draw the head(another commit), you finished the elephant on your computer, now you want someone to check your work(create a PR), they said yes! Then they used a magic printer printed your elephant on the white wall(merge).
+
 First thing first, get a copy of master branch:<br>
 ```bash
 git clone --recursive https://github.com/Llama-Group/Project-Llama
