@@ -14,3 +14,5 @@ This wiki is created and maintained by all contributors.
 * [Get started: git](https://github.com/Llama-Group/Project-Llama/wiki/Get-started:-Git)
 * [Introduction to work-flow](https://github.com/Llama-Group/Project-Llama/wiki/Introduction-to-work-flow)
 * [Algorithm list and manual](https://github.com/Llama-Group/Project-Llama/wiki/Algorithm-List-and-Manual)
+
+[访问中文wiki]()
