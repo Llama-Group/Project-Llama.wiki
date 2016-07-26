@@ -14,18 +14,18 @@ __TOC__
 == 广度优先搜索 ==
 == 深度优先搜索 ==
 == A星搜索 ==
-== Genetic Algorithm ==
-= Cryptography =
-== RSA with OpenSSL ==
+== 遗传算法 ==
+= 加密 =
+== RSA + OpenSSL ==
 已实现。
 
-= Statistics & Machine Learning =
-== Min Square ==
-== Logistic Regression ==
-== K-means ==
+= 统计与机器学习 =
+== 最小二乘法 ==
+== 回归分析 ==
+== K-means 算法 ==
 已实现。
 
-== Naive Bayes Classifier ==
+== 朴素贝叶斯分类器 ==
 已实现。
 
-== Back Propagation Neural Network ==
+== BP 神经网络 ==
