@@ -1,5 +1,6 @@
 ## Introduction to work-flow
 
+0. Read the Wiki.
 0. Come up some contribution to do.
 1. Create an issue to describe the purpose and detail of the contribution.
 2. In local, pull master branch from remote to make sure your master branch is up-to-date.
