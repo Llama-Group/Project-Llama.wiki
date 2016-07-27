@@ -1,20 +1,23 @@
 ## 这里是 Project-Llama 的中文项目主页!
 
-This wiki is created and maintained by all contributors.
 
-### This project is intended to:
-* Use git in practical.
-* Learn how a team works
-* Practice programming.
-* Learn the knowledge from textbooks in a different way.
-* Create reusable algorithms.
+### 项目的目的:
+* 实践 Git 的操作。
+* 学习团队协作的方式。
+* 提高代码技能。
+* 以不同方式学习课本上的知识。
+* 创建可复用的算法。
 
-### Content:
-* [Quick start](https://github.com/Llama-Group/Project-Llama/wiki/Quick-Start)
-* [Get started: git](https://github.com/Llama-Group/Project-Llama/wiki/Get-started:-Git)
-* [Introduction to work-flow](https://github.com/Llama-Group/Project-Llama/wiki/Introduction-to-work-flow)
-* [Algorithm list and manual](https://github.com/Llama-Group/Project-Llama/wiki/Algorithm-List-and-Manual)
+### 内容：
+* [快速开始](https://github.com/Llama-Group/Project-Llama/wiki/快速开始)
+* [从这里开始: Git](https://github.com/Llama-Group/Project-Llama/wiki/从这里开始：git)
+* [工作流程简介](https://github.com/Llama-Group/Project-Llama/wiki/工作流程简介)
+* [算法实现计划与进度](https://github.com/Llama-Group/Project-Llama/wiki/算法实现计划与进度)
 
-### Other stuff:
-* [Contributors]()
-* [访问中文wiki](https://github.com/Llama-Group/Project-Llama/wiki/%E4%B8%AD%E6%96%87wiki%E4%B8%BB%E9%A1%B5)
+### 其他:
+* [贡献人员]()
+* [访问英文 Wiki](https://github.com/Llama-Group/Project-Llama/wiki)
+
+
+
+这个主页由所有贡献者和主要成员一起维护。
