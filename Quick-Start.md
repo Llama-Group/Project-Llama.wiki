@@ -17,12 +17,22 @@ git clone --recursive https://github.com/Llama-Group/Project-Llama.git
 ./Project-Llama/build/build_cpp.sh -e [example name e.g. test_build]
 ```
 
+### 1.2 Build Llama C++ Benchmark
+```bash
+./Project-Llama/build/build_cpp.sh -b [benchmark name e.g. sort_benchmark]
+```
+
+### 1.3 Build all above
+```bash
+./Project-Llama/build/build_cpp.sh all
+```
+
 ### 2.0 Install Llama C++ library
 ```bash
 TO BE ADDED
 ```
 
-### 2.1 Run example after build
+### 2.1 Run example/benchmark after build
 ```bash
 ./bin-llama-cpp/[example name]
 ```
