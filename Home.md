@@ -17,4 +17,4 @@ This wiki is created and maintained by all contributors.
 
 ### Other stuff:
 * [Contributors]()
-* [访问中文wiki](https://github.com/Llama-Group/Project-Llama/wiki/%E4%B8%AD%E6%96%87-Wiki-%E4%B8%BB%E9%A1%B5)
+* [访问中文 wiki](https://github.com/Llama-Group/Project-Llama/wiki/%E4%B8%AD%E6%96%87-Wiki-%E4%B8%BB%E9%A1%B5)
