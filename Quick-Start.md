@@ -1,5 +1,8 @@
 ## Quick Start C++
 
+### Super Quick Start C++
+0 -> 1.3
+
 ### 0. Create work directory
 ```bash
 mkdir llama
@@ -25,6 +28,13 @@ git clone --recursive https://github.com/Llama-Group/Project-Llama.git
 ### 1.3 Build all above
 ```bash
 ./Project-Llama/build/build_cpp.sh all
+```
+
+### 1.4 Build for coverage test
+```bash
+./Project-Llama/build/build_cpp.sh all coverage
+cd ../build_llama_cpp
+make coverage
 ```
 
 ### 2.0 Install Llama C++ library
