@@ -3,6 +3,9 @@
 ### Super Quick Start C++
 0 -> 1.3 -> 2.1
 
+### Troubleshooting
+Follow super quick start C++, if fail, go to [Troubleshooting](https://github.com/Llama-Group/Project-Llama/wiki/Troubleshooting)
+
 ### 0. Create work directory
 ```bash
 mkdir llama
