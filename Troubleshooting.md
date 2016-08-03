@@ -1,0 +1,16 @@
+## Troubleshooting
+
+### Command not found: cmake
+CMake not installed, install CMake with version >= 2.8.11
+
+### <openssl/rsa.h> not found
+OpenSSL library not installed, or OpenSSL header file not in the right place (Mac). Install openssl or link openssl header folder to /usr/include/openssl:
+```bash
+ln -s /usr/local/Cellar/openssl /usr/include/openssl
+```
+
+### C++ error
+Check CXX compiler version, g++ >= 4.8, clang++ > 3.4
+
+### Others
+Contact hs1145@york.ac.uk
