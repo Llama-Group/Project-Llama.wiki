@@ -47,5 +47,5 @@ TO BE ADDED
 
 ### 2.1 Run example/benchmark after build
 ```bash
-./bin-llama-cpp/[example name]
+./bin_llama_cpp/[example name]
 ```
