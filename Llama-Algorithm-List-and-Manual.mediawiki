@@ -17,9 +17,6 @@ Added.
 == Depth-first Search ==
 == A* Search ==
 == Genetic Algorithm ==
-= Cryptography =
-== RSA with OpenSSL ==
-Added.
 
 = Statistics & Machine Learning =
 == Min Square ==
