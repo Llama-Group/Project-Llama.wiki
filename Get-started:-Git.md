@@ -47,7 +47,16 @@ Push:
 ```bash
 git push origin [branch name]
 ```
+Note: You do not have privilege to push to master.
 
 Merge:
 Merge master to your branch.
+```bash
+git checkout master
+git pull
+git checkout [your branch]
+git merge master
+```
+And solve your conflict then.
+
 Merge your branch to master(which you might not have privilege to do so).
