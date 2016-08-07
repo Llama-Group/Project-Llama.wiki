@@ -57,5 +57,15 @@ git commit -s
 git push origin [branch name]
 ```
 
-合并:
-将你的分支与主分支合并。（该操作需要高级权限).
+### 合并:
+
+当你的 PR 存在冲突时，记得将你的分支与主分支合并。
+```bash
+git checkout master
+git pull
+git checkout [your branch]
+git merge master
+```
+然后去解决冲突。
+
+最后把你的分支与主分支合并(该操作需要高级权限)
