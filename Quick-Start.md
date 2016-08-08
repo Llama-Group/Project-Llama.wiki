@@ -2,6 +2,7 @@
 
 ### Super Quick Start C++
 0 -> 1.3 -> 2.1
+Xcode user: 1.5
 
 ### Troubleshooting
 Follow super quick start C++, if fail, go to [Troubleshooting](https://github.com/Llama-Group/Project-Llama/wiki/Troubleshooting).
@@ -38,6 +39,19 @@ git clone --recursive https://github.com/Llama-Group/Project-Llama.git
 ./Project-Llama/build/build_cpp.sh all coverage
 cd ../build_llama_cpp
 make coverage
+```
+
+### 1.5 Generate Xcode project
+```bash
+./Project-Llama/build/build_cpp.sh -e [example name] xcode
+```
+or
+```bash
+./Project-Llama/build/build_cpp.sh -b [benchmark name] xcode
+```
+or
+```bash
+./Project-Llama/build/build_cpp.sh all Xcode
 ```
 
 ### 2.0 Install Llama C++ library
