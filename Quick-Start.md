@@ -51,7 +51,7 @@ or
 ```
 or
 ```bash
-./Project-Llama/build/build_cpp.sh all Xcode
+./Project-Llama/build/build_cpp.sh all xcode
 ```
 
 ### 2.0 Install Llama C++ library
