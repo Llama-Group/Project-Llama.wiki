@@ -59,7 +59,12 @@ or
 TO BE ADDED
 ```
 
-### 2.1 Run example/benchmark after build
+### 3.1 Run Llama Library Unit Test
 ```bash
-./bin_llama_cpp/[example name]
+./bin_llama_cpp/Llama_UnitTest
+```
+
+### 3.2 Run example/benchmark after build
+```bash
+./bin_llama_cpp/[example/benchmark name]
 ```
