@@ -5,8 +5,12 @@ __TOC__
 Added.
 
 == Insertion Sort ==
+Added.
+
 == Bucket Sort ==
 == Bubble Sort ==
+Added.
+
 == Merge Sort ==
 == Quick Sort ==
 == Sort Combinator ==
